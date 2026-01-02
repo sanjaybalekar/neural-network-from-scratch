@@ -1,0 +1,22 @@
+Time series  =  no random split =  data leakage from the future
+
+train on 2023 and test on 2021 = future data leaked, test results are unrealistically high and 
+does not reflect real world forecasting
+
+You record daily sales of a product for 5 years.
+
+Year 1 average sales ≈ 100
+Year 5 average sales ≈ 300
+Question 1:
+If the average itself keeps changing over time, can the model assume the future behaves like the past?
+stationarity = No — because a changing average means the statistical behavior of the series is evolving, 
+so past data is not a reliable representation of the future.
+
+variance is not just range also the data pints lying, e.g. withing range 0-100 we might have more data close to 50 low variance 
+and also can have data mostly near to 0,100 high variance
+here the variance varies
+
+in plot_acf  the correlation value for data with itself will be 1 and will vary from -1 to 1 for other values
+the shaded portion shows the confidence interval, means bars within shaded portion are not statistically significant
+no autocorrelation if all bars are within shaded region
+
